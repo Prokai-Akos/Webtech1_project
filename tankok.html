@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tankok – A második világháború harckocsijai</title>
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/tankok.css">
+</head>
+<body>
+
+  <header id="fejlec">
+    <div class="fejlec-belso">
+      <a class="logo" href="index.html">
+        <img src="img/logo.svg" alt="Logó: tank sziluett">
+        <span>WW2 Harckocsik</span>
+      </a>
+      <button id="menu-gomb" type="button" aria-label="Menü">&#9776;</button>
+      <nav id="fomenu">
+        <ul>
+          <li><a href="index.html">Főoldal</a></li>
+          <li><a href="tankok.html">Tankok</a></li>
+          <li><a href="osszehasonlitas.html">Összehasonlítás</a></li>
+          <li><a href="tortenet.html">Történet</a></li>
+          <li><a href="kapcsolat.html">Kapcsolat</a></li>
+          <li><a href="forrasok.html">Források</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="tartalom">
+    <div class="oldal-fejlec">
+      <h1>Harckocsik</h1>
+      <p>
+        Az alábbi kártyák tíz jelentős második világháborús harckocsit mutatnak be.
+        A gombokkal ország szerint szűrhet, a <em>Részletek</em> gomb pedig megmutatja a
+        legfontosabb műszaki adatokat.
+      </p>
+    </div>
+
+    <!-- Szűrőgombok: a data-orszag attribútum alapján szűr a tankok.js -->
+    <div id="szurok">
+      <button class="gomb gomb-masodlagos szuro kivalasztott" type="button" data-orszag="mind">Mind</button>
+      <button class="gomb gomb-masodlagos szuro" type="button" data-orszag="nemet">Németország</button>
+      <button class="gomb gomb-masodlagos szuro" type="button" data-orszag="szovjet">Szovjetunió</button>
+      <button class="gomb gomb-masodlagos szuro" type="button" data-orszag="amerikai">Egyesült Államok</button>
+      <button class="gomb gomb-masodlagos szuro" type="button" data-orszag="brit">Egyesült Királyság</button>
+      <button class="gomb gomb-masodlagos szuro" type="button" data-orszag="magyar">Magyarország</button>
+    </div>
+    <p id="talalatok" class="halvany"></p>
+
+    <!-- Ide kerülnek a JavaScript által létrehozott kártyák -->
+    <div id="tank-lista" class="kartya-racs"></div>
+
+    <noscript>
+      <p class="kiemelt">A kártyák megjelenítéséhez engedélyezze a JavaScriptet a böngészőben.</p>
+    </noscript>
+  </main>
+
+  <footer id="lablec">
+    <p>WW2 Harckocsik – webfejlesztés beadandó</p>
+    <p>A képek forrása: <a href="forrasok.html">Források oldal</a></p>
+  </footer>
+
+  <script src="js/jquery-3.7.1.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/tankok.js"></script>
+</body>
+</html>

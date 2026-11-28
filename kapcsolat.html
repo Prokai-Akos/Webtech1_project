@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kapcsolat – A második világháború harckocsijai</title>
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/urlap.css">
+  <style>
+    /*Ez a kevés nem kap küln css fájlt*/
+    #urlap-keret { max-width: 720px; }
+    #hiba-osszesito { display: none; }
+    #koszono { display: none; }
+  </style>
+</head>
+<body>
+
+  <header id="fejlec">
+    <div class="fejlec-belso">
+      <a class="logo" href="index.html">
+        <img src="img/logo.svg" alt="Logó: tank sziluett">
+        <span>WW2 Harckocsik</span>
+      </a>
+      <button id="menu-gomb" type="button" aria-label="Menü">&#9776;</button>
+      <nav id="fomenu">
+        <ul>
+          <li><a href="index.html">Főoldal</a></li>
+          <li><a href="tankok.html">Tankok</a></li>
+          <li><a href="osszehasonlitas.html">Összehasonlítás</a></li>
+          <li><a href="tortenet.html">Történet</a></li>
+          <li><a href="kapcsolat.html">Kapcsolat</a></li>
+          <li><a href="forrasok.html">Források</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="tartalom">
+    <div class="oldal-fejlec">
+      <h1>Kapcsolat és visszajelzés</h1>
+      <p>
+        Ha kérdése vagy észrevétele van az oldallal kapcsolatban, töltse ki az alábbi űrlapot.
+        A <span class="kotelezo">*</span>-gal jelölt mezők kitöltése kötelező. Az adatok nem kerülnek
+        elküldésre, az űrlap a JavaScript-ellenőrzés bemutatására szolgál.
+      </p>
+    </div>
+
+    <div id="urlap-keret">
+      <!-- A hibák összesítése: hibás beküldéskor jelenik meg -->
+      <div id="hiba-osszesito" class="uzenet-doboz hiba-doboz"></div>
+
+      <!-- novalidate: a böngésző saját ellenőrzése helyett a saját JavaScript kódunk ellenőriz -->
+      <form id="kapcsolat-urlap" action="#" method="post" novalidate>
+
+        <fieldset>
+          <legend>Személyes adatok</legend>
+
+          <div class="mezo">
+            <label for="nev">Név <span class="kotelezo">*</span></label>
+            <input type="text" id="nev" name="nev" placeholder="pl. Kiss Péter">
+          </div>
+
+          <div class="mezo">
+            <label for="email">E-mail cím <span class="kotelezo">*</span></label>
+            <input type="email" id="email" name="email" placeholder="pl. kiss.peter@example.com">
+          </div>
+
+          <div class="mezo">
+            <label for="szuletes">Születési dátum <span class="kotelezo">*</span></label>
+            <input type="date" id="szuletes" name="szuletes">
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Érdeklődés</legend>
+
+          <!-- Rádiógombok: pontosan egyet kell választani -->
+          <div class="mezo" id="mezo-nemzet">
+            <span class="mezo-cim">Melyik ország harckocsijai érdeklik leginkább? <span class="kotelezo">*</span></span>
+            <div class="valasztas-csoport">
+              <label><input type="radio" name="nemzet" value="Németország"> Németország</label>
+              <label><input type="radio" name="nemzet" value="Szovjetunió"> Szovjetunió</label>
+              <label><input type="radio" name="nemzet" value="Egyesült Államok"> Egyesült Államok</label>
+              <label><input type="radio" name="nemzet" value="Egyesült Királyság"> Egyesült Királyság</label>
+              <label><input type="radio" name="nemzet" value="Magyarország"> Magyarország</label>
+            </div>
+          </div>
+
+          <!-- Jelölőnégyzetek: legalább egyet kell választani -->
+          <div class="mezo" id="mezo-temak">
+            <span class="mezo-cim">Milyen témákról olvasna szívesen? (legalább egy) <span class="kotelezo">*</span></span>
+            <div class="valasztas-csoport">
+              <label><input type="checkbox" name="temak" value="Műszaki adatok"> Műszaki adatok</label>
+              <label><input type="checkbox" name="temak" value="Csaták"> Csaták</label>
+              <label><input type="checkbox" name="temak" value="Fejlesztéstörténet"> Fejlesztéstörténet</label>
+              <label><input type="checkbox" name="temak" value="Múzeumok"> Múzeumok</label>
+            </div>
+          </div>
+
+          <div class="mezo">
+            <label for="szin">Kedvenc terepszín <span class="kotelezo">*</span></label>
+            <input type="color" id="szin" name="szin" value="#556b2f">
+            <span class="halvany">A választott szín jelenik meg az összesítő keretén. Túl világos szín nem választható.</span>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Üzenet</legend>
+
+          <div class="mezo">
+            <label for="targy">Tárgy</label>
+            <input type="text" id="targy" name="targy" placeholder="nem kötelező">
+          </div>
+
+          <div class="mezo">
+            <label for="uzenet">Üzenet <span class="kotelezo">*</span></label>
+            <textarea id="uzenet" name="uzenet" rows="6" placeholder="Írja ide az üzenetét (legalább 20 karakter)..."></textarea>
+            <span id="karakter-szamlalo" class="halvany">0 / 500 karakter</span>
+          </div>
+
+          <div class="mezo" id="mezo-elfogad">
+            <label class="sor-cimke">
+              <input type="checkbox" id="elfogad" name="elfogad">
+              Elfogadom, hogy az adataimat csak az üzenet megválaszolására használják. <span class="kotelezo">*</span>
+            </label>
+          </div>
+        </fieldset>
+
+        <div class="gombsor">
+          <button type="submit" class="gomb">Küldés</button>
+          <button type="reset" class="gomb gomb-masodlagos">Űrlap törlése</button>
+        </div>
+      </form>
+
+      <!-- Sikeres beküldés után ide kerül az összesítő (a urlap.js hozza létre) -->
+      <div id="koszono"></div>
+    </div>
+  </main>
+
+  <footer id="lablec">
+    <p>WW2 Harckocsik – webfejlesztés beadandó</p>
+    <p>A képek forrása: <a href="forrasok.html">Források oldal</a></p>
+  </footer>
+
+  <script src="js/jquery-3.7.1.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/urlap.js"></script>
+</body>
+</html>

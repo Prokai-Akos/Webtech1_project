@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Történet – A második világháború harckocsijai</title>
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/tortenet.css">
+</head>
+<body>
+
+  <header id="fejlec">
+    <div class="fejlec-belso">
+      <a class="logo" href="index.html">
+        <img src="img/logo.svg" alt="Logó: tank sziluett">
+        <span>WW2 Harckocsik</span>
+      </a>
+      <button id="menu-gomb" type="button" aria-label="Menü">&#9776;</button>
+      <nav id="fomenu">
+        <ul>
+          <li><a href="index.html">Főoldal</a></li>
+          <li><a href="tankok.html">Tankok</a></li>
+          <li><a href="osszehasonlitas.html">Összehasonlítás</a></li>
+          <li><a href="tortenet.html">Történet</a></li>
+          <li><a href="kapcsolat.html">Kapcsolat</a></li>
+          <li><a href="forrasok.html">Források</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="tartalom">
+    <div class="oldal-fejlec">
+      <h1>A páncélos hadviselés története</h1>
+      <p>
+        1939 és 1945 között a harckocsik szerepe és felépítése alapvetően megváltozott.
+        Ez az oldal röviden összefoglalja a fejlődés fő szakaszait és a legfontosabb páncélos csatákat.
+      </p>
+    </div>
+
+    <section>
+      <h2>A harckocsik fő típusai</h2>
+      <p>A korszak harckocsijait általában tömegük és feladatuk szerint csoportosították:</p>
+      <ul>
+        <li><strong>Könnyű harckocsi</strong> – gyors, gyengén páncélozott, főként felderítésre (pl. 38M Toldi, M3 Stuart).</li>
+        <li><strong>Közepes harckocsi</strong> – a páncélos erők gerince, kiegyensúlyozott tűzerővel és mozgékonysággal (pl. T-34, Sherman, Panzer IV).</li>
+        <li><strong>Nehéz harckocsi</strong> – erős páncél és nagy kaliberű löveg, de lassú és drága (pl. Tiger I, IS-2).</li>
+        <li><strong>Gyalogsági harckocsi</strong> – brit kategória: lassú, nagyon erős páncélú jármű a gyalogság támogatására (pl. Matilda II, Churchill).</li>
+        <li><strong>Rohamlöveg és páncélvadász</strong> – forgatható torony nélküli, olcsóbb jármű (pl. StuG III, 40/43M Zrínyi).</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Idővonal</h2>
+      <p>
+        <button id="idovonal-gomb" class="gomb" type="button">Idővonal lejátszása</button>
+        <span class="halvany" style="margin-left: 10px;">Az események egymás után, animálva jelennek meg.</span>
+      </p>
+      <ol id="idovonal">
+        <li><span class="datum">1939. szeptember 1.</span> Németország megtámadja Lengyelországot. A páncélos hadosztályok gyors előretörése a „villámháború” alapja.</li>
+        <li><span class="datum">1940. május–június</span> Franciaország elfoglalása. A francia Char B1 és a brit Matilda páncélja erősebb, de a németek jobban szervezik meg a páncélosok együttműködését.</li>
+        <li><span class="datum">1941. június 22.</span> Megindul a Barbarossa hadművelet. A németeket meglepi a szovjet T-34 és KV-1, amelyek ellen a legtöbb lövegük hatástalan.</li>
+        <li><span class="datum">1942. augusztus</span> A Tiger I első bevetése Leningrád közelében.</li>
+        <li><span class="datum">1942. október–november</span> A második el-alameini csata Észak-Afrikában. Itt vetik be először a britek az amerikai Sherman tankokat.</li>
+        <li><span class="datum">1943. július</span> A kurszki csata, a háború egyik legnagyobb páncélos ütközete. Itt mutatkozik be a Panther.</li>
+        <li><span class="datum">1944. június 6.</span> Partraszállás Normandiában. A sövényekkel tagolt terepen a páncélosok nehezen mozognak.</li>
+        <li><span class="datum">1944. december</span> Ardenneki offenzíva, az utolsó nagy német támadás nyugaton.</li>
+        <li><span class="datum">1945. március</span> A „Tavaszi ébredés” hadművelet a Balatonnál – a német páncélos erők utolsó nagy támadása.</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Jelentős páncélos csaták</h2>
+      <p>Kattintson egy csata nevére a részletek megjelenítéséhez.</p>
+
+      <div class="csata">
+        <h3 class="csata-cim">El-Alamein (1942)</h3>
+        <div class="csata-tartalom">
+          <img src="img/csatak/el-alamein.jpg" alt="Sherman harckocsik El-Alameinnél, 1942">
+          <p>
+            A második el-alameini csatában a Montgomery vezette brit 8. hadsereg legyőzte Rommel
+            német–olasz erőit. A britek ekkor már jelentős számú amerikai gyártmányú Sherman
+            harckocsival rendelkeztek, amelyek 75 mm-es lövege felülmúlta a legtöbb ellenséges típust.
+          </p>
+          <p><a href="https://hu.wikipedia.org/wiki/Második_el-alameini_csata">Bővebben a Wikipédián</a></p>
+        </div>
+      </div>
+
+      <div class="csata">
+        <h3 class="csata-cim">Kurszk (1943)</h3>
+        <div class="csata-tartalom">
+          <img src="img/csatak/kurszk.jpg" alt="Szovjet katonák és T-34 tankok ellentámadása Kurszknál">
+          <p>
+            A Citadella hadműveletben a németek a kurszki kiszögellést akarták bekeríteni. A szovjetek
+            mélyen tagolt védelmet építettek ki, és a támadást megállították. Július 12-én Prohorovkánál
+            több száz harckocsi csapott össze. A csata után a keleti fronton a kezdeményezés végleg a
+            Vörös Hadseregé lett.
+          </p>
+          <p><a href="https://hu.wikipedia.org/wiki/Kurszki_csata">Bővebben a Wikipédián</a></p>
+        </div>
+      </div>
+
+      <div class="csata">
+        <h3 class="csata-cim">Normandia (1944)</h3>
+        <div class="csata-tartalom">
+          <img src="img/csatak/normandia.jpg" alt="Sherman harckocsik Vire felé haladnak, 1944">
+          <p>
+            A partraszállás után a szövetségesek a sűrű sövényekkel szabdalt normandiai tájon („bocage”)
+            harcoltak. A német Panther és Tiger tankok védekezésben nagyon hatékonyak voltak, a
+            szövetségesek azonban számbeli fölényükkel és légi támogatással végül áttörtek.
+          </p>
+          <p><a href="https://hu.wikipedia.org/wiki/Normandiai_partraszállás">Bővebben a Wikipédián</a></p>
+        </div>
+      </div>
+
+      <div class="csata">
+        <h3 class="csata-cim">Ardennek (1944–1945)</h3>
+        <div class="csata-tartalom">
+          <img src="img/csatak/ardennek.jpg" alt="A Cobra King nevű Sherman Bastogne-nál">
+          <p>
+            Az ardenneki offenzívában a németek meglepetésszerű támadással Antwerpen elérését tűzték ki
+            célul. A bekerített Bastogne-t december 26-án a Patton vezette 3. hadsereg páncélosai
+            szabadították fel; a képen az elsőként beérkező „Cobra King” nevű Sherman látható.
+          </p>
+          <p><a href="https://hu.wikipedia.org/wiki/Ardenneki_offenzíva">Bővebben a Wikipédián</a></p>
+        </div>
+      </div>
+
+      <div class="csata">
+        <h3 class="csata-cim">Balaton (1945)</h3>
+        <div class="csata-tartalom">
+          <img src="img/csatak/balaton.jpg" alt="Kilőtt német páncélososzlop 1945-ben">
+          <p>
+            A „Tavaszi ébredés” (Frühlingserwachen) hadműveletben a német erők a Balaton és a Velencei-tó
+            térségében próbálták visszaszorítani a szovjet csapatokat. A támadás néhány nap alatt elakadt,
+            és a háború utolsó jelentős német offenzívája lett.
+          </p>
+          <p><a href="https://hu.wikipedia.org/wiki/Tavaszi_ébredés_hadművelet">Bővebben a Wikipédián</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="doboz">
+      <h2 style="margin-top: 0;">Magyar harckocsik</h2>
+      <p>
+        A Magyar Királyi Honvédség saját fejlesztésű harckocsikat is rendszeresített. A
+        <strong>38M Toldi</strong> könnyű harckocsi svéd licenc alapján készült, a
+        <strong>40M Turán</strong> közepes harckocsi pedig a cseh Škoda T-21 továbbfejlesztése volt.
+        1943-tól a <strong>40/43M Zrínyi</strong> rohamtarack is gyártásba került. A magyar páncélosok
+        1944-ben Galíciában és Erdélyben, majd Magyarország területén harcoltak.
+      </p>
+    </section>
+  </main>
+
+  <footer id="lablec">
+    <p>WW2 Harckocsik – webfejlesztés beadandó</p>
+    <p>A képek forrása: <a href="forrasok.html">Források oldal</a></p>
+  </footer>
+
+  <script src="js/jquery-3.7.1.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/tortenet.js"></script>
+</body>
+</html>

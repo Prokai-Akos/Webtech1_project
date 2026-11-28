@@ -1,11 +1,134 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="hu">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Főoldal – A második világháború harckocsijai</title>
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/index.css">
 </head>
+
 <body>
-    <h1>This is for the initial commit</h1>
+  <header id="fejlec">
+    <div class="fejlec-belso">
+      <a class="logo" href="index.html">
+        <img src="img/logo.svg" alt="Logó: tank sziluett">
+        <span>WW2 Harckocsik</span>
+      </a>
+      <button id="menu-gomb" type="button" aria-label="Menü">&#9776;</button>
+      <nav id="fomenu">
+        <ul>
+          <li><a href="index.html">Főoldal</a></li>
+          <li><a href="tankok.html">Tankok</a></li>
+          <li><a href="osszehasonlitas.html">Összehasonlítás</a></li>
+          <li><a href="tortenet.html">Történet</a></li>
+          <li><a href="kapcsolat.html">Kapcsolat</a></li>
+          <li><a href="forrasok.html">Források</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="tartalom">
+    <section id="bevezeto" class="ket-hasab">
+      <div>
+        <h1>A második világháború harckocsijai</h1>
+        <p>
+          A harckocsi az első világháborúban jelent meg, de igazán a
+          <span class="kiemelt">második világháborúban (1939–1945)</span> vált a szárazföldi
+          hadviselés meghatározó eszközévé. Ez az oldal a korszak legismertebb tankjait
+          mutatja be: honnan származtak, milyen műszaki adataik voltak, és mely csatákban
+          játszottak fontos szerepet.
+        </p>
+        <p style="margin-bottom: 20px;">
+          Az oldal egy webfejlesztési beadandó része, ezért a tartalom rövid, ismeretterjesztő jellegű.
+        </p>
+        <a class="gomb" href="tankok.html">Tankok megtekintése</a>
+        <a class="gomb gomb-masodlagos" href="osszehasonlitas.html">Adatok összehasonlítása</a>
+      </div>
+      <figure class="bevezeto-kep">
+        <img src="img/csatak/normandia.jpg" alt="Sherman harckocsik vonulnak Normandiában, 1944">
+        <figcaption>Brit Sherman harckocsik Normandiában, 1944. augusztus (forrás: Wikimedia Commons)</figcaption>
+      </figure>
+    </section>
+
+    <section>
+      <h2>Miről szól az oldal?</h2>
+      <p>
+        A háború alatt a résztvevő országok több tízezer harckocsit gyártottak. A konstrukciók
+        gyorsan fejlődtek: <strong>1939-ben</strong> még a könnyű, vékony páncélú tankok voltak jellemzők,
+        <strong>1945-re</strong> viszont már 40–60 tonnás, nagy kaliberű löveggel felszerelt járművek harcoltak.
+      </p>
+
+      <h3>A bemutatott országok</h3>
+      <ul class="oldal-lista">
+        <li><strong>Németország</strong> – Panzer IV, Panther, Tiger I</li>
+        <li><strong>Szovjetunió</strong> – T-34, IS-2</li>
+        <li><strong>Egyesült Államok</strong> – M4 Sherman, M26 Pershing</li>
+        <li><strong>Egyesült Királyság</strong> – Matilda II, Churchill</li>
+        <li><strong>Magyarország</strong> – 40M Turán</li>
+      </ul>
+
+      <h3>Az oldal felépítése</h3>
+      <ol class="oldal-lista">
+        <li><a href="tankok.html">Tankok</a> – a harckocsik adatlapjai, ország szerint szűrhetők.</li>
+        <li><a href="osszehasonlitas.html">Összehasonlítás</a> – a műszaki adatok egy rendezhető táblázatban.</li>
+        <li><a href="tortenet.html">Történet</a> – a páncélos hadviselés fejlődése és a fontosabb csaták.</li>
+        <li><a href="kapcsolat.html">Kapcsolat</a> – visszajelzés küldése egy űrlapon keresztül.</li>
+        <li><a href="forrasok.html">Források</a> – a képek és az adatok forrásai.</li>
+      </ol>
+    </section>
+
+    <section id="tudtad" class="doboz">
+      <h3 style="margin-bottom: 8px;">Tudta?</h3>
+      <button id="tudtad-gomb" class="gomb gomb-masodlagos" type="button">Érdekesség megjelenítése</button>
+      <div id="tudtad-szoveg">
+        <p id="tudtad-mondat"></p>
+        <button id="kovetkezo-gomb" class="gomb" type="button">Következő</button>
+        <span id="tudtad-szamlalo" class="halvany"></span>
+      </div>
+    </section>
+
+    <section id="kiemeltek">
+      <h2>Kiemelt harckocsik</h2>
+      <div class="kartya-racs">
+        <article class="kartya">
+          <img src="img/tankok/t34.jpg" alt="T-34 harckocsi múzeumban">
+          <div class="kartya-szoveg">
+            <span class="cimke">Szovjetunió</span>
+            <h3>T-34</h3>
+            <p>Döntött páncélzata, jó terepjáró képessége és egyszerű gyárthatósága miatt a háború egyik legfontosabb tankja lett.</p>
+          </div>
+        </article>
+        <article class="kartya">
+          <img src="img/tankok/tiger1.jpg" alt="Tiger I harckocsi a bovingtoni múzeumban">
+          <div class="kartya-szoveg">
+            <span class="cimke">Németország</span>
+            <h3>Tiger I</h3>
+            <p>Erős páncélú, 88 mm-es löveggel felszerelt nehéz harckocsi. Drága volt, és mindössze 1347 darab készült belőle.</p>
+          </div>
+        </article>
+        <article class="kartya">
+          <img src="img/tankok/sherman.jpg" alt="M4 Sherman harckocsi">
+          <div class="kartya-szoveg">
+            <span class="cimke">Egyesült Államok</span>
+            <h3>M4 Sherman</h3>
+            <p>A szövetségesek legnagyobb számban gyártott tankja: közel 50 000 darab készült, és szinte minden fronton harcolt.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <footer id="lablec">
+    <p>WW2 Harckocsik – webfejlesztés beadandó</p>
+    <p>A képek forrása: <a href="forrasok.html">Források oldal</a></p>
+  </footer>
+
+  <script src="js/jquery-3.7.1.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/erdekessegek.js"></script>
 </body>
 </html>

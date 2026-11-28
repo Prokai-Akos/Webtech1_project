@@ -1,0 +1,20 @@
+#szurok {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    #talalatok { margin-bottom: 20px; }
+
+    .reszletek {
+      display: none;
+      margin: 0 0 12px;
+      padding: 10px 12px;
+      background-color: #f7f5ef;
+      border-radius: 4px;
+      font-size: 0.9rem;
+    }
+    .reszletek ul { margin: 0; padding-left: 18px; }
+
+    .kartya .gomb { margin-top: auto; align-self: flex-start; }/* a gomb mindig a kártya aljára kerül */    

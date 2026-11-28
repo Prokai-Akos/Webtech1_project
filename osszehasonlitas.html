@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Összehasonlítás – A második világháború harckocsijai</title>
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/urlap.css">
+  <link rel="stylesheet" href="css/osszehasonlitas.css">
+</head>
+<body>
+
+  <header id="fejlec">
+    <div class="fejlec-belso">
+      <a class="logo" href="index.html">
+        <img src="img/logo.svg" alt="Logó: tank sziluett">
+        <span>WW2 Harckocsik</span>
+      </a>
+      <button id="menu-gomb" type="button" aria-label="Menü">&#9776;</button>
+      <nav id="fomenu">
+        <ul>
+          <li><a href="index.html">Főoldal</a></li>
+          <li><a href="tankok.html">Tankok</a></li>
+          <li><a href="osszehasonlitas.html">Összehasonlítás</a></li>
+          <li><a href="tortenet.html">Történet</a></li>
+          <li><a href="kapcsolat.html">Kapcsolat</a></li>
+          <li><a href="forrasok.html">Források</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="tartalom">
+    <div class="oldal-fejlec">
+      <h1>Műszaki adatok összehasonlítása</h1>
+      <p>
+        A táblázat a bemutatott harckocsik főbb adatait tartalmazza. Egy oszlop fejlécére kattintva
+        a sorok az adott oszlop szerint rendeződnek (újabb kattintásra fordított sorrendben).
+        Egy sorra kattintva az kijelölhető, a keresőmezővel pedig név vagy ország alapján szűrhet.
+      </p>
+    </div>
+
+    <div id="eszkozok">
+      <div class="mezo">
+        <label for="kereso">Keresés:</label>
+        <input type="text" id="kereso" placeholder="pl. Tiger vagy német">
+      </div>
+      <button id="legjobb-gomb" class="gomb gomb-masodlagos" type="button">Legnagyobb értékek kiemelése</button>
+      <button id="torles-gomb" class="gomb gomb-masodlagos" type="button">Kijelölések törlése</button>
+    </div>
+
+    <div class="tablazat-keret">
+      <table id="adat-tablazat">
+        <caption>A második világháború tíz harckocsijának adatai (kerekített értékek)</caption>
+        <thead>
+          <tr>
+            <th class="rendezheto" data-tipus="szoveg">Név<span class="nyil"></span></th>
+            <th class="rendezheto" data-tipus="szoveg">Ország<span class="nyil"></span></th>
+            <th class="rendezheto" data-tipus="szam">Hadrendbe állás<span class="nyil"></span></th>
+            <th class="rendezheto" data-tipus="szam">Tömeg (t)<span class="nyil"></span></th>
+            <th class="rendezheto" data-tipus="szam">Löveg (mm)<span class="nyil"></span></th>
+            <th class="rendezheto" data-tipus="szam">Elülső páncél (mm)<span class="nyil"></span></th>
+            <th class="rendezheto" data-tipus="szam">Sebesség (km/h)<span class="nyil"></span></th>
+            <th class="rendezheto" data-tipus="szam">Gyártott db<span class="nyil"></span></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Panzer IV</td><td>német</td><td class="szam">1939</td><td class="szam">25</td>
+            <td class="szam">75</td><td class="szam">80</td><td class="szam">38</td><td class="szam">8500</td>
+          </tr>
+          <tr>
+            <td>Panther</td><td>német</td><td class="szam">1943</td><td class="szam">44,8</td>
+            <td class="szam">75</td><td class="szam">80</td><td class="szam">46</td><td class="szam">6000</td>
+          </tr>
+          <tr>
+            <td>Tiger I</td><td>német</td><td class="szam">1942</td><td class="szam">57</td>
+            <td class="szam">88</td><td class="szam">100</td><td class="szam">38</td><td class="szam">1347</td>
+          </tr>
+          <tr>
+            <td>T-34</td><td>szovjet</td><td class="szam">1940</td><td class="szam">26,5</td>
+            <td class="szam">76,2</td><td class="szam">45</td><td class="szam">53</td><td class="szam">35000</td>
+          </tr>
+          <tr>
+            <td>IS-2</td><td>szovjet</td><td class="szam">1944</td><td class="szam">46</td>
+            <td class="szam">122</td><td class="szam">120</td><td class="szam">37</td><td class="szam">3850</td>
+          </tr>
+          <tr>
+            <td>M4 Sherman</td><td>amerikai</td><td class="szam">1942</td><td class="szam">30,3</td>
+            <td class="szam">75</td><td class="szam">51</td><td class="szam">40</td><td class="szam">49000</td>
+          </tr>
+          <tr>
+            <td>M26 Pershing</td><td>amerikai</td><td class="szam">1945</td><td class="szam">41,9</td>
+            <td class="szam">90</td><td class="szam">102</td><td class="szam">40</td><td class="szam">2200</td>
+          </tr>
+          <tr>
+            <td>Matilda II</td><td>brit</td><td class="szam">1939</td><td class="szam">25</td>
+            <td class="szam">40</td><td class="szam">78</td><td class="szam">24</td><td class="szam">3000</td>
+          </tr>
+          <tr>
+            <td>Churchill</td><td>brit</td><td class="szam">1941</td><td class="szam">39</td>
+            <td class="szam">75</td><td class="szam">152</td><td class="szam">24</td><td class="szam">7400</td>
+          </tr>
+          <tr>
+            <td>40M Turán</td><td>magyar</td><td class="szam">1942</td><td class="szam">18,2</td>
+            <td class="szam">40</td><td class="szam">50</td><td class="szam">47</td><td class="szam">285</td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <td colspan="2">Átlag (a látható sorokból)</td>
+            <td class="szam">–</td>
+            <td class="szam" id="atlag-tomeg"></td>
+            <td class="szam" id="atlag-loveg"></td>
+            <td class="szam" id="atlag-pancel"></td>
+            <td class="szam" id="atlag-sebesseg"></td>
+            <td class="szam" id="osszes-gyartas"></td>
+          </tr>
+        </tfoot>
+      </table>
+    </div>
+    <p id="nincs-talalat" class="kiemelt">Nincs a keresésnek megfelelő harckocsi.</p>
+
+    <h2>Mit mutatnak az adatok?</h2>
+    <ul>
+      <li>A <strong>tömeg</strong> és a <strong>páncélvastagság</strong> a háború során jelentősen nőtt: az 1939-es tankok 20–25 tonnásak voltak, 1944–45-re a nehéz harckocsik elérték a 45–57 tonnát.</li>
+      <li>A <strong>gyártott mennyiség</strong> legalább annyira fontos volt, mint a minőség: a T-34-es és a Sherman tömeggyártása döntő előnyt adott a szövetségeseknek.</li>
+      <li>A páncélzat <span style="text-decoration: underline;">döntése</span> (ferde elhelyezése) miatt a valódi védelem nagyobb volt, mint amit a milliméterben megadott vastagság mutat.</li>
+    </ul>
+    <p class="halvany">Megjegyzés: a gyártási adatok forrásonként eltérhetnek, a táblázat kerekített értékeket tartalmaz.</p>
+  </main>
+
+  <footer id="lablec">
+    <p>WW2 Harckocsik – webfejlesztés beadandó</p>
+    <p>Az adatok forrása: <a href="forrasok.html">Források oldal</a></p>
+  </footer>
+
+  <script src="js/jquery-3.7.1.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/tablazat.js"></script>
+</body>
+</html>

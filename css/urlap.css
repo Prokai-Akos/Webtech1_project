@@ -1,0 +1,122 @@
+fieldset {
+  border: 1px solid #d6d1c0;
+  border-radius: 6px;
+  background-color: #ffffff;
+  padding: 16px 20px 6px;
+  margin: 0 0 20px;
+}
+
+legend {
+  font-family: Georgia, serif;
+  font-weight: 700;
+  color: #3b4231;
+  padding: 0 6px;
+}
+
+.mezo { margin-bottom: 16px; }
+.mezo label, .mezo-cim { display: block; font-weight: 600; margin-bottom: 5px; }
+.kotelezo { color: #a33a1f; }
+
+/* szöveges mezők, dátum, szövegterület */
+input[type="text"],
+input[type="email"],
+input[type="date"],
+textarea {
+  width: 100%;
+  max-width: 480px;
+  font: inherit;
+  padding: 8px 10px;
+  border: 1px solid #b9b3a0;
+  border-radius: 4px;
+  background-color: #fdfcf9;
+  color: #2b2b26;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input[type="date"] { max-width: 220px; }
+textarea { max-width: 100%; resize: vertical; }
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="date"]:focus,
+textarea:focus {
+  outline: none;
+  border-color: #6b5320;
+  box-shadow: 0 0 0 3px rgba(138, 109, 59, 0.25);
+}
+
+/* színválasztó */
+input[type="color"] {
+  width: 60px;
+  height: 36px;
+  padding: 2px;
+  border: 1px solid #b9b3a0;
+  border-radius: 4px;
+  background-color: #ffffff;
+  cursor: pointer;
+  vertical-align: middle;
+  margin-right: 8px;
+}
+
+/* rádiógombok és jelölőnégyzetek csoportja */
+.valasztas-csoport {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 18px;
+  padding: 6px 8px;
+  border: 1px solid transparent;
+  border-radius: 4px;
+}
+
+.valasztas-csoport label,
+.mezo .sor-cimke { font-weight: normal; cursor: pointer; }
+
+input[type="radio"],
+input[type="checkbox"] {
+  accent-color: #3b4231;
+  width: 16px;
+  height: 16px;
+  vertical-align: -2px;
+  margin-right: 4px;
+}
+
+/* ---------- Hibás és helyes állapot (a urlap.js állítja) ---------- */
+input.hibas, textarea.hibas, .valasztas-csoport.hibas { border: 2px solid #c0392b; background-color: #fdf0ee; }
+input.helyes, textarea.helyes { border-color: #4f7a3a; }
+
+.sor-cimke.hibas { color: #c0392b; }
+
+/* a mező alatt megjelenő hibaüzenet */
+.hiba-uzenet {
+  display: block;
+  color: #c0392b;
+  font-size: 0.88rem;
+  margin-top: 4px;
+}
+
+/* ---------- Gombok az űrlap alján ---------- */
+.gombsor { display: flex; gap: 10px; margin-bottom: 20px; }
+
+button[type="submit"] { min-width: 120px; }
+
+/* ---------- Üzenetdobozok ---------- */
+.uzenet-doboz { padding: 14px 18px; border-radius: 4px; margin-bottom: 20px; }
+.hiba-doboz { background-color: #fdf0ee; border: 1px solid #e3a59c; color: #7d2418; }
+.hiba-doboz ul { margin: 6px 0 0; padding-left: 20px; }
+.siker-doboz { background-color: #ffffff; border: 3px solid #556b2f; }
+
+.siker-doboz dl {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 4px 14px;
+}
+.siker-doboz dt { font-weight: 600; }
+.siker-doboz dd { margin: 0; }
+
+.szinminta {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  border: 1px solid #777;
+  vertical-align: -2px;
+  margin-right: 6px;
+}

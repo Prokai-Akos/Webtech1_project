@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- Saját készítésű, egyszerű tank-sziluett logó -->
+  <circle cx="32" cy="32" r="31" fill="#8a6d3b"/>
+  <circle cx="32" cy="32" r="27" fill="#3b4231"/>
+  <!-- löveg -->
+  <rect x="34" y="23" width="20" height="3" rx="1" fill="#e8e4d6"/>
+  <!-- torony -->
+  <path d="M22 30 L25 21 H38 L41 30 Z" fill="#e8e4d6"/>
+  <!-- test -->
+  <path d="M12 31 H52 L48 38 H16 Z" fill="#e8e4d6"/>
+  <!-- lánctalp -->
+  <rect x="14" y="38" width="36" height="8" rx="4" fill="#c9c2a8"/>
+  <g fill="#3b4231">
+    <circle cx="19" cy="42" r="2"/>
+    <circle cx="26" cy="42" r="2"/>
+    <circle cx="33" cy="42" r="2"/>
+    <circle cx="40" cy="42" r="2"/>
+    <circle cx="46" cy="42" r="2"/>
+  </g>
+</svg>

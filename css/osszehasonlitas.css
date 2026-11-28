@@ -1,0 +1,17 @@
+#eszkozok {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      gap: 15px;
+      margin-bottom: 15px;
+    }
+#eszkozok .mezo { margin: 0; }
+
+th.rendezheto { cursor: pointer; user-select: none; }/* rendezhető oszlopfejlécek */
+th.rendezheto:hover { background-color: #525b44; }
+th .nyil { font-size: 0.75em; opacity: 0.8; margin-left: 4px; }
+tbody tr.kijelolt { background-color: #f1dfb4; }
+
+td.legjobb { font-weight: 700; color: #6b3a10; background-color: #e4ebd5; }
+
+#nincs-talalat { display: none; }
